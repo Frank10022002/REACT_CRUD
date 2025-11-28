@@ -21,3 +21,10 @@ model Empleado {
   estado    String   @default("Activo")
   createdAt DateTime @default(now())
 }
+
+// NUEVO: Modelo para registrar ventas y graficarlas
+model Venta {
+  id        Int      @id @default(autoincrement())
+  monto     Float
+  fecha     DateTime @default(now())
+}
